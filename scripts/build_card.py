@@ -144,7 +144,7 @@ def build(theme: str, stats: dict) -> str:
     for i, row in enumerate(ascii_rows):
         y = top + 10 + i * line_h * 0.82
         out.append(
-            f'<text class="r" style="animation-delay:{i*0.04:.2f}s" x="{ascii_x}" y="{y:.1f}">{html.escape(row)}</text>'
+            f'<text class="r" style="animation-delay:{i*0.04:.2f}s" x="{ascii_x}" y="{y:.1f}">{html.escape(row).replace(" ", "&#160;")}</text>'
         )
     out.append("</g>")
 
