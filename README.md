@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://zikui.ai"><img src="assets/header.svg" alt="Zikui AI - AI that beats bureaucracy" width="100%"></a>
+  <a href="https://zikui.ai"><img src="assets/hero.svg" alt="Zikui AI turns a parking fine into a filed appeal: it reads the fine, writes a law-based appeal, files it with the authority and the fine is cancelled" width="100%"></a>
 </p>
 
 <p align="center">
@@ -10,34 +10,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/card-light.svg">
-    <img src="assets/card-dark.svg" alt="Elisha Vas, founder of Zikui AI" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hud-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hud-light.svg">
+    <img src="assets/hud-dark.svg" alt="Founder command center: live GitHub activity of Elisha Vas, founder of Zikui AI" width="100%">
   </picture>
 </p>
 
-### What I'm building
-
-**[Zikui AI](https://zikui.ai)** turns a traffic or parking fine into a filed appeal. You snap a photo of the fine, the engine reads it, drafts an appeal grounded in the Traffic Regulations and municipal bylaws, and files it directly with the authority in your name. Then it follows the case until the authority answers.
-
-| 📸 Snap | ⚖️ Draft | 📨 File | 🔔 Follow |
-|:--|:--|:--|:--|
-| Photo of the fine, details read automatically | A law-based appeal written for your exact case | Submitted straight to the authority, in your name | Updates on every change until the decision |
-
-It works with about 250 local authorities, Israel Police and the public-transport operators.
-
-### Built with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,postgres,docker,cloudflare,python,swift,linux&perline=9" alt="TypeScript, Next.js, React, PostgreSQL, Docker, Cloudflare, Python, Swift, Linux">
+<p align="center">
+  <img src="assets/contrib-3d.svg" alt="A year of contributions in 3D" width="100%">
 </p>
 
-### Shipping every day
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheDevDapper/TheDevDapper/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TheDevDapper/TheDevDapper/output/github-snake.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/TheDevDapper/TheDevDapper/output/github-snake.svg">
-</picture>
-
-<sub>The card above refreshes itself every day from live GitHub data.</sub>
+<p align="center"><sub>Everything above refreshes itself every day from live GitHub data.</sub></p>
